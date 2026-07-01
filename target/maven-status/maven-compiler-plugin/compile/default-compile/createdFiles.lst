@@ -1,0 +1,4 @@
+com/xen/dailyreward/DailyReward.class
+com/xen/dailyreward/hook/VaultHook.class
+com/xen/dailyreward/command/DailyRewardCommand.class
+com/xen/dailyreward/manager/CooldownManager.class

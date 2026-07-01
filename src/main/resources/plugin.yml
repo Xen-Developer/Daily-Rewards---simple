@@ -1,0 +1,13 @@
+name: DailyReward
+version: '${project.version}'
+main: com.xen.dailyreward.DailyReward
+api-version: '1.20'
+author: Salah Eldin Mohamed - xen_
+description: Daily login rewards using Vault economy.
+depend: [Vault]
+
+commands:
+  dailyreward:
+    description: Claim your daily reward.
+    usage: /dailyreward [info]
+    aliases: [daily, claim]

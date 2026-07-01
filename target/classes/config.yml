@@ -1,0 +1,11 @@
+# DailyReward configuration
+
+# How many hours must pass before a player can claim again.
+cooldown-hours: 24
+
+# The Vault economy amount rewarded per claim.
+reward-amount: 100.0
+
+messages:
+  claimed: "&aYou claimed your daily reward of &e%amount%&a!"
+  on-cooldown: "&cYou already claimed your reward. Try again in &e%time%&c."
